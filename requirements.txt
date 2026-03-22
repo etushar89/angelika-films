@@ -1,0 +1,7 @@
+# Angelika Film Center Scraper - Dependencies
+playwright>=1.40.0  # Headless browser for JavaScript-rendered pages
+beautifulsoup4>=4.12.0  # HTML parsing
+lxml>=4.9.0  # Faster HTML parser (optional, falls back to html.parser)
+
+# After installing, run:
+# python -m playwright install chromium
